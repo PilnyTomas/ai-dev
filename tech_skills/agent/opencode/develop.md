@@ -51,9 +51,11 @@ For each task:
      it saves meaningful context or execution time. Use one reviewer when an
      independent check is likely to catch a consequential mistake.
    - *High-risk, broad, or ambiguous:* delegate discovery and implementation
-     to @implementer, then request independent review from @integrity-reviewer
-     and @minimalism-reviewer. Use both when correctness and scope warrant
-     separate review.
+     to @implementer, then request independent review from @integrity-reviewer,
+     @minimalism-reviewer, and @security-reviewer. Use each when correctness,
+     scope, or security exposure warrants separate review. Require
+     @security-reviewer for changes touching credentials, secrets, local paths,
+     external input, permissions, containment, or security claims.
 
    Assess risk from behavioral impact, scope, reversibility, safety/security,
    and uncertainty—not task size alone. Do not delegate merely to follow a
