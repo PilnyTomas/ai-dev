@@ -1,0 +1,99 @@
+AI Development Standards - Dual License
+=======================================
+
+Copyright (c) 2026 Pilny Tomas. All rights reserved.
+
+This repository is source-available. It may be used under EITHER:
+
+  (A) the Free Personal-Use License in Section A; OR
+  (B) a paid Commercial License granted in writing by the copyright
+      holder.
+
+Any professional or commercial use without a paid Commercial License is
+not permitted.
+
+----------------------------------------------------------------------
+A. FREE PERSONAL-USE LICENSE
+----------------------------------------------------------------------
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to use, copy, modify, and create derivative works of the
+Software solely for Personal Use, subject to the conditions in Section C.
+
+"Personal Use" means use by a natural person, solely for that person's
+own private, non-commercial purposes (for example, learning, hobby
+projects, personal research, and personal projects).
+
+Personal Use does NOT include any use:
+
+  - in connection with any employer, company, organization, or client;
+  - in any professional, business, employment, contracting, or
+    freelance capacity;
+  - that is commercial, revenue-generating, or intended to produce
+    commercial value;
+  - inside any company's or organization's internal or production
+    systems;
+  - to develop, test, evaluate, or operate commercial products or
+    services; or
+  - by any legal entity (such as a company or organization) rather than
+    by a natural person for themselves.
+
+Any use that does not qualify as Personal Use is "Professional or
+Commercial Use" and requires a paid Commercial License.
+
+----------------------------------------------------------------------
+B. PROFESSIONAL / COMMERCIAL USE REQUIRES PAYMENT (COMMERCIAL LICENSE)
+----------------------------------------------------------------------
+
+If the Software is used in any professional setup or for any commercial
+purpose, including, without limitation:
+
+  - use by, for, or on behalf of any company, business, organization,
+    employer, contractor, freelancer, or other legal entity;
+  - use by any employee, contractor, consultant, or agent in the course
+    of professional work;
+  - use to develop, build, test, operate, or support commercial
+    products, services, or business processes;
+  - use in any internal, production, or customer-facing system; or
+  - any commercial, revenue-generating, or business use, in whole or in
+    part;
+
+then the user must obtain a paid Commercial License from the copyright
+holder and pay the applicable fee before such use. Price and terms are
+set in a separate written agreement with the copyright holder.
+
+Contact for Commercial Licenses and payment:
+
+  Pilny Tomas
+  pilnyt@seznam.cz
+
+Contact the copyright holder at the email address above to discuss
+commercial-license pricing and payment arrangements.
+
+No professional or commercial use is granted under Section A. Any such
+use without a paid Commercial License is a breach of this license; all
+rights to such use terminate automatically, and the copyright holder
+reserves all rights, including the right to require payment for such
+use and to seek remedies.
+
+----------------------------------------------------------------------
+C. CONDITIONS (apply to Section A; a paid license may add terms)
+----------------------------------------------------------------------
+
+1. The above copyright notice and this license notice shall be included
+   in all copies or substantial portions of the Software. Attribution
+   must be preserved.
+2. No trademark or branding rights are granted.
+3. The copyright holder's name may not be used to endorse or promote
+   products derived from this software without prior written permission.
+4. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE
+   FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+   CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION
+   WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+5. Any violation of this license automatically terminates the rights
+   granted under Section A. On termination, you must stop using the
+   Software and destroy all copies in your possession.
