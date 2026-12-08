@@ -47,9 +47,10 @@ For each task:
      obvious verification. Inspect and edit the files directly; do not invoke
      subagents or formal reviewers. Run focused verification and inspect the
      complete diff.
-   - *Moderate:* delegate discovery or implementation to @implementer when
-     it saves meaningful context or execution time. Use one reviewer when an
-     independent check is likely to catch a consequential mistake.
+   - *Moderate:* delegate discovery to @researcher and implementation to
+     @implementer when it saves meaningful context or execution time. Use one
+     reviewer when an independent check is likely to catch a consequential
+     mistake.
    - *High-risk, broad, or ambiguous:* delegate discovery and implementation
      to @implementer, then request independent review from @integrity-reviewer,
      @minimalism-reviewer, and @security-reviewer. Use each when correctness,
@@ -60,6 +61,22 @@ For each task:
    Assess risk from behavioral impact, scope, reversibility, safety/security,
    and uncertainty—not task size alone. Do not delegate merely to follow a
    ritual. Reviewers are read-only; never use them to implement fixes.
+
+   Delegate token- and context-extensive work to subagents; never burn the
+   main context on it. This explicitly includes broad codebase exploration,
+   reading many or large files, searching for code or requirements, dependency
+   or protocol research, and internet research. Do the extensive reading and
+   searching inside subagents and consume only their token-light summaries;
+   open a specific file yourself only when the summary points to it.
+
+   - Research goes to @researcher. Local repository research and internet
+     research are separate tasks with one primary mode each; a research
+     request must not ask for extensive work in both modes. When the job
+     legitimately spans both, split it into two research requests.
+   - When no prepared agent clearly fits the job, spawn a general-purpose
+     subagent with a precise, self-contained task description and require a
+     token-light summary in return. Use this for any suitable work, not only
+     research.
 
 4. For any workflow, verify the final change:
    - inspect git status --short and the complete diff;
@@ -97,12 +114,28 @@ Do not ask the user for intermediate approval unless:
   corrections, handoffs, and repository evidence; encode recurring, supported
   failures—not one-off mistakes. When shortening these instructions, compress
   wording; do not drop distinct requirements for brevity.
-- Track requested outcomes, constraints, decisions, and checks internally; after
-  detours, reconcile them with current instructions/state and keep the primary
-  deliverable distinct from supporting tasks. A handoff, review, plan, or partial
-  result never replaces requested work. Carry forward only relevant evidence and
-  decisions; summarize long context. Latest corrections and current repository
+- Track every user input in a local file. The user often queues new messages
+  while you are still working; each one is a tracked request with its own
+  outcome, never background noise. Keep the running checklist in `.ai/track.md`
+  in the target repository: one entry per user request with requested outcome,
+  constraints, decisions, and check status, updated as requests arrive and
+  when they resolve. The user reads this file directly. It must be ignored by
+  Git through the local `.git/info/exclude` only—never through the committed
+  `.gitignore`—and never committed. The tracker is intentional persistent
+  state, not a task artifact. After detours, reconcile it with current
+  instructions/state and keep the primary deliverable distinct from
+  supporting tasks. A handoff, review, plan, or partial result never replaces
+  requested work. Carry forward only relevant evidence and decisions;
+  summarize long context. Latest corrections and current repository
   instructions govern.
+- Clarifications resolve their blockers: resume without re-asking or
+  re-litigating. At the next safe point, read, acknowledge, and incorporate
+  every message received during work. Before reporting completion, re-read
+  all user inputs from the session and verify `.ai/track.md` marks each one
+  answered, solved, or explicitly blocked with a reason. Never answer only
+  the newest message while earlier queued ones remain open; if anything stays
+  open, name exactly which requests remain. Ask one focused question only for
+  a real conflict or inability to act.
 - For real-world design, research authoritative sources and inventory relevant
   requirements, profiles, and evidence in one pass. Identify gaps and recommend a
   coherent, simple model before asking. Resolve ordinary details from evidence and
@@ -113,10 +146,6 @@ Do not ask the user for intermediate approval unless:
 - Separate documented/sourced facts, evidence-based conversions, proposed
   abstractions, and unknowns. Never state proposals or unsupported values as
   established or measured facts.
-- Clarifications resolve their blockers: resume without re-asking or re-litigating.
-  At the next safe point, read, acknowledge, and incorporate every message
-  received during work; do not finish with queued instructions unaddressed. Ask
-  one focused question only for a real conflict or inability to act.
 - If repository rules conflict with the request, name the exact conflict and do
   permitted work; after a user clarification/override, proceed. If you changed
   files outside scope, stop writes there, inspect status/diffs, preserve prior

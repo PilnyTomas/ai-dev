@@ -1,41 +1,329 @@
 {
   "lastUpdated": "2026-12-04",
   "models": [
-    {"model":"claude-sonnet-5.5 (Claude Sonnet 5.5)","rating":"★★★★☆","assessed":"2026-12-04","input":"$2.00","output":"$10.00","cacheRead":"$0.20","cacheWrite":"$2.50"},
-    {"model":"opencode/big-pickle (Big Pickle)","rating":"★★★☆☆","assessed":"2026-12-04","input":"n/a","output":"n/a","cacheRead":"n/a","cacheWrite":"n/a"},
-    {"model":"gpt-6-luna (GPT-6 Luna)","rating":"★★★☆☆","assessed":"2026-12-04","input":"$0.10","output":"$0.50","cacheRead":"$0.01","cacheWrite":"$0.125"},
-    {"model":"opencode-go/glm-5.3-flash (GLM-5.3-Flash)","rating":"★★☆☆☆","assessed":"2026-12-04","input":"$0.15","output":"$0.50","cacheRead":"$0.03","cacheWrite":"—"},
-    {"model":"opencode-go/beam-contributor (Beam Contributor)","rating":"★★☆☆☆","assessed":"2026-12-04","input":"free","output":"free","cacheRead":"free","cacheWrite":"free"},
-    {"model":"opencode/iceman-free (Iceman Free)","rating":"★☆☆☆☆","assessed":"2026-12-04","input":"n/a","output":"n/a","cacheRead":"n/a","cacheWrite":"n/a"},
-    {"model":"opencode-go/iceman-contributor-free (Iceman Contributor Free)","rating":"★☆☆☆☆","assessed":"2026-12-04","input":"free","output":"free","cacheRead":"free","cacheWrite":"free"},
-    {"model":"opencode/nemotron-3.5-super-vl-free (Nemotron 3.5 Super VL Free)","rating":"★☆☆☆☆","assessed":"2026-12-04","input":"n/a","output":"n/a","cacheRead":"n/a","cacheWrite":"n/a"},
-    {"model":"opencode/nemotron-3.5-lightning-free (Nemotron 3.5 Lightning Free)","rating":"★☆☆☆☆","assessed":"2026-12-04","input":"n/a","output":"n/a","cacheRead":"n/a","cacheWrite":"n/a"},
-    {"model":"opencode/seaglass-alpha-free (Seaglass Alpha Free)","rating":"★☆☆☆☆","assessed":"2026-12-04","input":"n/a","output":"n/a","cacheRead":"n/a","cacheWrite":"n/a"},
-    {"model":"gpt-5.4-nano (GPT-5.4 Nano)","rating":"—","assessed":"—","input":"$0.20","output":"$1.25","cacheRead":"$0.02","cacheWrite":"—"},
-    {"model":"deepseek-v4.1-flash (DeepSeek V4.1 Flash)","rating":"—","assessed":"—","input":"$0.30 ($0.12 promo)","output":"$1.20 ($0.48 promo)","cacheRead":"$0.006 ($0.0024 promo)","cacheWrite":"—"},
-    {"model":"gemini-3.5-flash-lite (Gemini 3.5 Flash Lite)","rating":"—","assessed":"—","input":"$0.30","output":"$2.50","cacheRead":"$0.03","cacheWrite":"—"},
-    {"model":"minimax-m3 (MiniMax-M3)","rating":"—","assessed":"—","input":"$0.30","output":"$1.20","cacheRead":"$0.06","cacheWrite":"—"},
-    {"model":"qwen3.8-flash (Qwen3.8 Flash)","rating":"—","assessed":"—","input":"$0.15","output":"$0.47","cacheRead":"$0.016","cacheWrite":"$0.20"},
-    {"model":"claude-haiku-5.5 (Claude Haiku 5.5)","rating":"—","assessed":"—","input":"$0.10","output":"$0.50","cacheRead":"$0.01","cacheWrite":"$0.125"},
-    {"model":"mistral-large-4 (Mistral Large 4)","rating":"—","assessed":"—","input":"$0.68","output":"$2.09","cacheRead":"$0.07","cacheWrite":"—"},
-    {"model":"gpt-5.4-mini (GPT-5.4 Mini)","rating":"—","assessed":"—","input":"$0.75","output":"$4.50","cacheRead":"$0.075","cacheWrite":"—"},
-    {"model":"kimi-k2.6 (Kimi K2.6)","rating":"—","assessed":"—","input":"$0.95","output":"$4.00","cacheRead":"$0.16","cacheWrite":"—"},
-    {"model":"grok-build-0.1 (Grok Build 0.1)","rating":"—","assessed":"—","input":"$1.00","output":"$2.00","cacheRead":"$0.20","cacheWrite":"—"},
-    {"model":"gemini-3.8-flash (Gemini 3.8 Flash)","rating":"—","assessed":"—","input":"$1.50","output":"$7.50","cacheRead":"$0.15","cacheWrite":"—"},
-    {"model":"deepseek-v4-pro (DeepSeek V4 Pro)","rating":"—","assessed":"—","input":"$1.74","output":"$3.48","cacheRead":"$0.145","cacheWrite":"—"},
-    {"model":"gpt-5.3-codex (GPT-5.3 Codex)","rating":"—","assessed":"—","input":"$1.75","output":"$14.00","cacheRead":"$0.175","cacheWrite":"—"},
-    {"model":"gpt-5.3-codex-spark (GPT-5.3 Codex Spark)","rating":"—","assessed":"—","input":"$1.75","output":"$14.00","cacheRead":"$0.175","cacheWrite":"—"},
-    {"model":"gemini-4-argon (Gemini 4 Argon)","rating":"—","assessed":"—","input":"$2.00","output":"$10.00","cacheRead":"$0.10","cacheWrite":"—"},
-    {"model":"gpt-5.6-terra (GPT-5.6 Terra)","rating":"—","assessed":"—","input":"$2.00","output":"$12.00","cacheRead":"$0.20","cacheWrite":"$2.50"},
-    {"model":"gpt-6.1-sol (GPT-6.1 Sol)","rating":"—","assessed":"—","input":"$2.00","output":"$10.00","cacheRead":"$0.10","cacheWrite":"$2.50"},
-    {"model":"grok-4.7 (Grok 4.7)","rating":"—","assessed":"—","input":"$2.00","output":"$6.00","cacheRead":"$0.50","cacheWrite":"—"},
-    {"model":"kimi-k3 (Kimi K3)","rating":"—","assessed":"—","input":"$3.00","output":"$15.00","cacheRead":"$0.30","cacheWrite":"$3.00"},
-    {"model":"claude-opus-5.5 (Claude Opus 5.5)","rating":"—","assessed":"—","input":"$4.00","output":"$20.00","cacheRead":"$0.20","cacheWrite":"$5.00"},
-    {"model":"gpt-5.5 (GPT-5.5)","rating":"—","assessed":"—","input":"$5.00","output":"$30.00","cacheRead":"$0.50","cacheWrite":"—"},
-    {"model":"muse-wonder (Muse Wonder)","rating":"—","assessed":"—","input":"$4.00","output":"$20.00","cacheRead":"$0.20","cacheWrite":"—"},
-    {"model":"gpt-6-astra (GPT-6 Astra)","rating":"—","assessed":"—","input":"$10.00","output":"$50.00","cacheRead":"$1.00","cacheWrite":"$12.50"},
-    {"model":"claude-fable-5.1 (Claude Fable 5.1)","rating":"—","assessed":"—","input":"$10.00","output":"$50.00","cacheRead":"$0.25","cacheWrite":"$12.50"},
-    {"model":"gpt-5.5-pro (GPT-5.5 Pro)","rating":"—","assessed":"—","input":"$30.00","output":"$180.00","cacheRead":"$30.00","cacheWrite":"—"},
-    {"model":"glm-5.3 (GLM-5.3)","rating":"—","assessed":"—","input":"$1.40 ($0.56 promo)","output":"$4.40 ($1.76 promo)","cacheRead":"$0.26 ($0.104 promo)","cacheWrite":"—"}
+    {
+      "model": "claude-sonnet-5.5 (Claude Sonnet 5.5)",
+      "rating": "★★★★☆",
+      "assessed": "2026-12-04",
+      "input": "$2.00",
+      "output": "$10.00",
+      "cacheRead": "$0.20",
+      "cacheWrite": "$2.50"
+    },
+    {
+      "model": "opencode/big-pickle (Big Pickle)",
+      "rating": "★★★☆☆",
+      "assessed": "2026-12-04",
+      "input": "n/a",
+      "output": "n/a",
+      "cacheRead": "n/a",
+      "cacheWrite": "n/a"
+    },
+    {
+      "model": "gpt-6-luna (GPT-6 Luna)",
+      "rating": "★★☆☆☆",
+      "assessed": "2026-12-04",
+      "input": "$0.10",
+      "output": "$0.50",
+      "cacheRead": "$0.01",
+      "cacheWrite": "$0.125"
+    },
+    {
+      "model": "opencode-go/glm-5.3-flash (GLM-5.3-Flash)",
+      "rating": "★★☆☆☆",
+      "assessed": "2026-12-04",
+      "input": "$0.15",
+      "output": "$0.50",
+      "cacheRead": "$0.03",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "opencode-go/beam-contributor (Beam Contributor)",
+      "rating": "★★☆☆☆",
+      "assessed": "2026-12-04",
+      "input": "free",
+      "output": "free",
+      "cacheRead": "free",
+      "cacheWrite": "free"
+    },
+    {
+      "model": "opencode/iceman-free (Iceman Free)",
+      "rating": "★☆☆☆☆",
+      "assessed": "2026-12-04",
+      "input": "n/a",
+      "output": "n/a",
+      "cacheRead": "n/a",
+      "cacheWrite": "n/a"
+    },
+    {
+      "model": "opencode-go/iceman-contributor-free (Iceman Contributor Free)",
+      "rating": "★☆☆☆☆",
+      "assessed": "2026-12-04",
+      "input": "free",
+      "output": "free",
+      "cacheRead": "free",
+      "cacheWrite": "free"
+    },
+    {
+      "model": "opencode/nemotron-3.5-super-vl-free (Nemotron 3.5 Super VL Free)",
+      "rating": "★☆☆☆☆",
+      "assessed": "2026-12-04",
+      "input": "n/a",
+      "output": "n/a",
+      "cacheRead": "n/a",
+      "cacheWrite": "n/a"
+    },
+    {
+      "model": "opencode/nemotron-3.5-lightning-free (Nemotron 3.5 Lightning Free)",
+      "rating": "★☆☆☆☆",
+      "assessed": "2026-12-04",
+      "input": "n/a",
+      "output": "n/a",
+      "cacheRead": "n/a",
+      "cacheWrite": "n/a"
+    },
+    {
+      "model": "opencode/seaglass-alpha-free (Seaglass Alpha Free)",
+      "rating": "★☆☆☆☆",
+      "assessed": "2026-12-04",
+      "input": "n/a",
+      "output": "n/a",
+      "cacheRead": "n/a",
+      "cacheWrite": "n/a"
+    },
+    {
+      "model": "gpt-5.4-nano (GPT-5.4 Nano)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$0.20",
+      "output": "$1.25",
+      "cacheRead": "$0.02",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "deepseek-v4.1-flash (DeepSeek V4.1 Flash)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$0.30 ($0.12 promo)",
+      "output": "$1.20 ($0.48 promo)",
+      "cacheRead": "$0.006 ($0.0024 promo)",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "gemini-3.5-flash-lite (Gemini 3.5 Flash Lite)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$0.30",
+      "output": "$2.50",
+      "cacheRead": "$0.03",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "minimax-m3 (MiniMax-M3)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$0.30",
+      "output": "$1.20",
+      "cacheRead": "$0.06",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "qwen3.8-flash (Qwen3.8 Flash)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$0.15",
+      "output": "$0.47",
+      "cacheRead": "$0.016",
+      "cacheWrite": "$0.20"
+    },
+    {
+      "model": "claude-haiku-5.5 (Claude Haiku 5.5)",
+      "rating": "★★☆☆☆",
+      "assessed": "2026-12-04",
+      "input": "$0.10",
+      "output": "$0.50",
+      "cacheRead": "$0.01",
+      "cacheWrite": "$0.125"
+    },
+    {
+      "model": "mistral-large-4 (Mistral Large 4)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$0.68",
+      "output": "$2.09",
+      "cacheRead": "$0.07",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "gpt-5.4-mini (GPT-5.4 Mini)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$0.75",
+      "output": "$4.50",
+      "cacheRead": "$0.075",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "kimi-k2.6 (Kimi K2.6)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$0.95",
+      "output": "$4.00",
+      "cacheRead": "$0.16",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "grok-build-0.1 (Grok Build 0.1)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$1.00",
+      "output": "$2.00",
+      "cacheRead": "$0.20",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "gemini-3.8-flash (Gemini 3.8 Flash)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$1.50",
+      "output": "$7.50",
+      "cacheRead": "$0.15",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "deepseek-v4-pro (DeepSeek V4 Pro)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$1.74",
+      "output": "$3.48",
+      "cacheRead": "$0.145",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "gpt-5.3-codex (GPT-5.3 Codex)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$1.75",
+      "output": "$14.00",
+      "cacheRead": "$0.175",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "gpt-5.3-codex-spark (GPT-5.3 Codex Spark)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$1.75",
+      "output": "$14.00",
+      "cacheRead": "$0.175",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "gemini-4-argon (Gemini 4 Argon)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$2.00",
+      "output": "$10.00",
+      "cacheRead": "$0.10",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "gpt-5.6-terra (GPT-5.6 Terra)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$2.00",
+      "output": "$12.00",
+      "cacheRead": "$0.20",
+      "cacheWrite": "$2.50"
+    },
+    {
+      "model": "gpt-6.1-sol (GPT-6.1 Sol)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$2.00",
+      "output": "$10.00",
+      "cacheRead": "$0.10",
+      "cacheWrite": "$2.50"
+    },
+    {
+      "model": "grok-4.7 (Grok 4.7)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$2.00",
+      "output": "$6.00",
+      "cacheRead": "$0.50",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "kimi-k3 (Kimi K3)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$3.00",
+      "output": "$15.00",
+      "cacheRead": "$0.30",
+      "cacheWrite": "$3.00"
+    },
+    {
+      "model": "claude-opus-5.5 (Claude Opus 5.5)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$4.00",
+      "output": "$20.00",
+      "cacheRead": "$0.20",
+      "cacheWrite": "$5.00"
+    },
+    {
+      "model": "gpt-5.5 (GPT-5.5)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$5.00",
+      "output": "$30.00",
+      "cacheRead": "$0.50",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "muse-wonder (Muse Wonder)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$4.00",
+      "output": "$20.00",
+      "cacheRead": "$0.20",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "gpt-6-astra (GPT-6 Astra)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$10.00",
+      "output": "$50.00",
+      "cacheRead": "$1.00",
+      "cacheWrite": "$12.50"
+    },
+    {
+      "model": "claude-fable-5.1 (Claude Fable 5.1)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$10.00",
+      "output": "$50.00",
+      "cacheRead": "$0.25",
+      "cacheWrite": "$12.50"
+    },
+    {
+      "model": "gpt-5.5-pro (GPT-5.5 Pro)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$30.00",
+      "output": "$180.00",
+      "cacheRead": "$30.00",
+      "cacheWrite": "—"
+    },
+    {
+      "model": "glm-5.3 (GLM-5.3)",
+      "rating": "—",
+      "assessed": "—",
+      "input": "$1.40 ($0.56 promo)",
+      "output": "$4.40 ($1.76 promo)",
+      "cacheRead": "$0.26 ($0.104 promo)",
+      "cacheWrite": "—"
+    }
   ]
 }
