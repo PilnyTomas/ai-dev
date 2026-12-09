@@ -26,20 +26,10 @@ alongside these preservation, scope, and evidence requirements.
 ## Scope
 
 - Do not make repository changes unless the user asks for action.
-- Git access is read-only by default. Without explicit user approval, agents
-  may run only read-only Git commands: `status`, `diff`, `log`, `show`,
-  `ls-files`, `blame`, `branch` (listing), `remote` (listing), `tag`
-  (listing), `worktree list`. Any command that changes the index, working
-  tree, commit history, refs, remotes, or remote hosting state—`git add`,
-  `git restore`, `git checkout`, `git reset`, `git stash`, `git clean`,
-  `git commit`, `git push`, `git pull`, `git merge`, `git rebase`, `git
-  submodule`, tag/branch creation, GitHub CLI writes—requires the user to
-  request the operation and approve the exact command or commands first.
-  This includes staging, committing, pushing, and submodule changes.
-- Never unstage, discard, or overwrite the user's staged or modified work.
-  `git restore --staged`, `git reset`, `git checkout -- <path>`, and
-  `git stash` destroy user state and are forbidden unless the user requests
-  that exact action in the current message.
+- Never change a Git index, commit history, refs, remotes, or remote hosting state
+  unless the user explicitly requests the operation and approves the exact
+  command or commands first. This includes staging, committing, pushing, and
+  submodule changes.
 - Do not invent facts; mark unknowns `UNCONFIRMED`.
 - When human corrections or redirections reveal a repeated or high-impact mismatch,
   finish the immediate task, then propose a concrete durable rule/skill/workflow

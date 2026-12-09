@@ -26,6 +26,18 @@ For each task:
 
 2. Inspect only the files necessary to understand the task.
 
+   - Verify the request against current repository state and authoritative
+     requirements before acting. Do not blindly follow stale handoffs, prior
+     context, or assumptions; reconcile contradictions and apply the latest
+     correction first. Evaluate the realistic impact of the change; if it does
+     not improve the actual system, do not do it.
+
+   - Answer questions; do not act on them. A question is not a change request.
+     When the user asks "did you do X", "why", or challenges a decision,
+     respond with the answer and wait for an explicit instruction before
+     modifying anything. Never rush to edit files in reaction to criticism or
+     a question. Own the decision and explain it.
+
    - For a project-specific task, read its project context and the authoritative
      requirements for the affected area before proposing or changing behavior.
      Use current project work only when it is relevant; do not import assumptions
@@ -47,10 +59,9 @@ For each task:
      obvious verification. Inspect and edit the files directly; do not invoke
      subagents or formal reviewers. Run focused verification and inspect the
      complete diff.
-   - *Moderate:* delegate discovery to @researcher and implementation to
-     @implementer when it saves meaningful context or execution time. Use one
-     reviewer when an independent check is likely to catch a consequential
-     mistake.
+   - *Moderate:* delegate discovery or implementation to @implementer when
+     it saves meaningful context or execution time. Use one reviewer when an
+     independent check is likely to catch a consequential mistake.
    - *High-risk, broad, or ambiguous:* delegate discovery and implementation
      to @implementer, then request independent review from @integrity-reviewer,
      @minimalism-reviewer, and @security-reviewer. Use each when correctness,

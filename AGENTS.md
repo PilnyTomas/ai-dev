@@ -4,13 +4,17 @@ This repository is the canonical home for shared agent rules, reusable agent
 roles, and skills. It is designed to be consumed by other repositories as a Git
 submodule, commonly at `.ai/standards/`.
 
-## Rule zero: Git writes require explicit command approval
+## Rule zero for interactive chats: NO Git changes! You can only read!
 
 Never run a command that changes a Git index, commit history, refs, remotes, or
 GitHub state unless the user explicitly requests the Git operation and approves
 the exact command or commands first. This includes `git add`, `git commit`,
 `git push`, `git submodule add`, and GitHub CLI write operations. File edits and
 copying files are not Git writes; report them without staging.
+
+This does not apply to the deterministic caretaker system overseeing the AI
+loops in pod. Caretakers are white-listed defined programs allowed to perform
+coomits and pushes to dedicated devel branches.
 
 ## Rules
 
