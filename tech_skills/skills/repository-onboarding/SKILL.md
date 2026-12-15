@@ -25,6 +25,25 @@ Your task is NOT to change source code, build files, or CI.
 - Create or modify only `AGENTS.md` and `.ai/context.md`, except the required
   local Git exclude patterns above.
 
+## Global OpenCode setup (when applicable)
+
+When the target repository consumes the shared `ai-dev` standards through a
+global OpenCode installation, configure that installation through config and
+real directories rather than junctions or symlinks:
+
+- Add shared skill directories to the `skills` array in `opencode.json(c)`.
+- Add shared rule files to the `instructions` array.
+- Add the shared `tech_skills` directory as a `references` entry.
+- Keep `~/.config/opencode/agents/` and `~/.config/opencode/commands/` as real
+  directories; publish their Markdown files by copying individually and
+  skipping names that already exist.
+- Never replace a whole global `agents`, `commands`, or `skills` directory
+  with a junction or symlink to a repository.
+
+Do not perform this global setup as part of onboarding unless the repository
+owner explicitly asks for it; onboarding itself only creates repository-local
+files.
+
 ## Procedure
 
 1. Inspect the target root and Git status. Do not overwrite existing files. Inventory
