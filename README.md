@@ -17,6 +17,7 @@ Canonical home for reusable technical agent rules, agent roles, and skills.
 - `tech_skills/skills/` — reusable procedures.
 - [WINDOWS_HERDR_GIT_BASH_SETUP.md](WINDOWS_HERDR_GIT_BASH_SETUP.md) — optional Windows notes for Herdr and Git Bash.
 - [OPENCODE_GLOBAL_SETUP.md](OPENCODE_GLOBAL_SETUP.md) — global/local OpenCode references, agents, and plugins.
+- [VSCODE_GLOBAL_SETUP.md](VSCODE_GLOBAL_SETUP.md) — global/local VS Code (Copilot) references, agents, skills, and rules.
 
 Consumers can add this repository as a submodule at `.ai/standards/`. The shared
 files then live at `.ai/standards/tech_skills/`; each consumer retains its own

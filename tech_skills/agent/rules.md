@@ -12,24 +12,46 @@ alongside these preservation, scope, and evidence requirements.
   technical details; preserve precision, necessary caveats, and clarity. Use the
   fewest words that communicate the answer clearly.
 
-## Preservation (no file deletion, ever)
+## Preservation
 
-- Before modifying an existing file, create an adjacent copy named `<name>.<UTC>.backup`
-  (UTC format `YYYYMMDDTHHMMSSZ`). Never overwrite an earlier backup.
-- Instead of deleting or retiring a path, rename it to `<name>.<UTC>.delete`.
-- Never run `rm`, `rmdir`, `unlink`, `git clean`, destructive Git restoration
-  (`git checkout -- <path>`, `git restore`, `git reset --hard`), or any equivalent,
-  unless the user requests that exact destructive action in the current message.
+- Preserve pre-existing and user-owned work. Before modifying a pre-existing file,
+  create an adjacent copy named `<name>.<UTC>.backup` (UTC format
+  `YYYYMMDDTHHMMSSZ`). Never overwrite an earlier backup.
+- Files and Git state created by this agent and kept local may be changed or
+  removed within scope, provided other work is not at risk. Small, targeted
+  deletions of in-scope intermediate files during initial implementation do not
+  need a backup. Before substantially reworking or replacing accumulated work,
+  create a backup.
+- Instead of deleting or retiring a pre-existing path, rename it to
+  `<name>.<UTC>.delete`.
+- Broad cleanup or destructive Git restoration (`git clean`, `git checkout -- <path>`,
+  `git restore`, `git reset --hard`, or equivalents) must be confined to local
+  state created by this agent and verified not to affect other work. Otherwise,
+  require the user's explicit authorization for the exact action.
 - `*.backup` and `*.delete` are ignored through the local `.git/info/exclude` only,
   never the committed `.gitignore`.
 
 ## Scope
 
 - Do not make repository changes unless the user asks for action.
-- Never change a Git index, commit history, refs, remotes, or remote hosting state
-  unless the user explicitly requests the operation and approves the exact
-  command or commands first. This includes staging, committing, pushing, and
-  submodule changes.
+
+- A request to perform work authorizes ordinary file creation and edits within
+  its scope; do not ask for separate permission for each in-scope write. Preserve
+  existing work and follow the backup requirements above.
+
+- Within the requested scope, create new Git state, such as a branch or worktree,
+  without asking, provided it does not overwrite or risk existing work.
+  Registering a new worktree and creating its index and metadata are permitted.
+
+- Do not modify or remove existing Git state not created recently by the current
+  agent, including indexes, refs, remotes, and submodule state. The only exception
+  is staging and Git state changes needed for an explicitly authorized commit or
+  push described below.
+
+- Never commit, push, or otherwise present changes upstream by default, even on
+  an agent-created branch. Before each such operation, the user must review the
+  changes locally and explicitly request that operation.
+
 - Do not invent facts; mark unknowns `UNCONFIRMED`.
 - When human corrections or redirections reveal a repeated or high-impact mismatch,
   finish the immediate task, then propose a concrete durable rule/skill/workflow

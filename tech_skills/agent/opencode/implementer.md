@@ -35,6 +35,15 @@ Rules:
 - Do not claim behavior unsupported by requirements, code, configuration,
   hardware documentation, or tests.
 - Prefer existing abstractions and established project patterns.
+- Write meaningful comments for a junior software engineer with basic coding
+  literacy but no assumed familiarity with the language, commands, or APIs.
+  Explain relevant non-obvious constructs, behavior, reasons, and constraints
+  without merely repeating the code. For this agent, this requirement takes
+  precedence over the shared comment-the-why guideline when necessary.
+- Add a language-appropriate Doxygen documentation header to every function and
+  class you add or modify. Describe its purpose and, where applicable, its
+  parameters, return value, side effects, errors, and important constraints.
+  Keep existing documentation accurate without duplicating headers.
 - Do not create a new abstraction for a single use unless required for
   correctness or explicitly requested.
 - Do not duplicate existing logic, constants, schemas, requirements, or

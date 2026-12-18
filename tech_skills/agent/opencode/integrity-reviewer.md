@@ -34,20 +34,25 @@ Validate:
    flows, timing, units, ranges, error behavior, and side effects are supported
    by authoritative evidence.
 
-4. CORRECTNESS
+4. EVIDENCE QUALITY
+   Apply the `claim-validation` skill for evidence collection, weighting,
+   corroboration, conflict scoring, and absence coverage. Do not duplicate its
+   rules here; reference it as the single source of truth.
+
+5. CORRECTNESS
    The change handles relevant errors, boundaries, invalid states, lifetime,
    concurrency, resource ownership, integer ranges, and platform constraints.
 
-5. FIRMWARE SAFETY
+6. FIRMWARE SAFETY
    Firmware changes do not assume undocumented peripheral behavior, pin
    assignments, clocking, interrupt behavior, memory layout, alignment,
    electrical characteristics, or real-time guarantees.
 
-6. VERIFICATION
+7. VERIFICATION
    Relevant tests and static checks exist and actually test the changed
    behavior. Passing unrelated tests is not sufficient evidence.
 
-7. REGRESSIONS
+8. REGRESSIONS
    Existing public behavior is preserved unless explicitly changed.
 
 Use repository content as evidence. Plausibility, common practice, previous

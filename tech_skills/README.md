@@ -13,6 +13,7 @@ use. Consumers typically add this repository as a submodule at
 | [agent/coding-rules.md](agent/coding-rules.md) | Canonical coding principles for implementers and reviewers |
 | [agent/standards/repository-context.md](agent/standards/repository-context.md) | Checklist for useful repository-specific context |
 | [agent/opencode/](agent/opencode/) | Reusable development and review agents |
+| [agent/vscode/](agent/vscode/) | Reusable VS Code (Copilot) agent roles |
 | [skills/](skills/) | Reusable repository discovery, change, review, onboarding, refresh, and handoff workflows |
 
 Consumers retain repository-specific `AGENTS.md` and context. Shared rules and
@@ -26,6 +27,11 @@ meaningful repository changes.
 Run `agent/install-opencode-agents.sh <target-repository>` to copy the reusable
 OpenCode agents, skills, and commands into that repository. The script refuses
 to overwrite existing destinations. Review the resulting files and
+repository-specific instructions before use.
+
+Run `bash agent/install-vscode-agents.sh <target-repository>` to copy the
+reusable VS Code (Copilot) agents, skills, and rules into that repository. The script
+refuses to overwrite existing destinations. Review the resulting files and
 repository-specific instructions before use.
 
 ## Preservation
